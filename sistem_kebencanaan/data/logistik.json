@@ -1,0 +1,42 @@
+[
+    {
+        "id": 1,
+        "nama": "Beras",
+        "kategori": "Pangan",
+        "jumlah": 120,
+        "satuan": "kg",
+        "lokasi": "Gudang Utama",
+        "batas_minimum": 50,
+        "keterangan": "Prioritas untuk dapur umum"
+    },
+    {
+        "id": 2,
+        "nama": "Air Mineral",
+        "kategori": "Pangan",
+        "jumlah": 80,
+        "satuan": "dus",
+        "lokasi": "Posko Utama",
+        "batas_minimum": 40,
+        "keterangan": "Siap distribusi"
+    },
+    {
+        "id": 3,
+        "nama": "Selimut",
+        "kategori": "Sandang",
+        "jumlah": 35,
+        "satuan": "pcs",
+        "lokasi": "Gudang Barat",
+        "batas_minimum": 60,
+        "keterangan": "Perlu pengadaan tambahan"
+    },
+    {
+        "id": 4,
+        "nama": "Obat P3K",
+        "kategori": "Kesehatan",
+        "jumlah": 24,
+        "satuan": "paket",
+        "lokasi": "Posko Kesehatan",
+        "batas_minimum": 20,
+        "keterangan": "Untuk tindakan awal"
+    }
+]

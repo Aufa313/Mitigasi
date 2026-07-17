@@ -1,0 +1,32 @@
+[
+    {
+        "id": 1,
+        "nama": "Andi Pratama",
+        "kontak": "0812-2000-1001",
+        "keahlian": "Evakuasi",
+        "wilayah": "Jakarta Timur",
+        "kelompok": "Tim Evakuasi A",
+        "status": "Aktif",
+        "catatan": "Siap tugas malam"
+    },
+    {
+        "id": 2,
+        "nama": "Siti Rahma",
+        "kontak": "0812-2000-1002",
+        "keahlian": "Kesehatan",
+        "wilayah": "Jakarta Selatan",
+        "kelompok": "Tim Medis",
+        "status": "Aktif",
+        "catatan": "Perawat"
+    },
+    {
+        "id": 3,
+        "nama": "Budi Santoso",
+        "kontak": "0812-2000-1003",
+        "keahlian": "Logistik",
+        "wilayah": "Jakarta Barat",
+        "kelompok": "Tim Logistik",
+        "status": "Siaga",
+        "catatan": "Koordinator distribusi"
+    }
+]
